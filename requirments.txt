@@ -1,0 +1,8 @@
+google-generativeai
+uvicorn
+pydantic
+fastapi[standard]
+numpy
+httpx
+numpy
+beautifulsoup4
