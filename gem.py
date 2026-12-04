@@ -1,9 +1,10 @@
+import os
 import json
 import google.generativeai as genai
 from google.generativeai.types import HarmCategory, HarmBlockThreshold
 import requests
 from bs4 import BeautifulSoup
-genai.configure(api_key="AIzaSyBpttM-n9l6xGeNOtE4GgRrLjOTmDsOuHA")
+genai.configure(api_key=os.environ["GEMINI_API_KEY"])  # set GEMINI_API_KEY before running
 with open('my_list.json', 'r') as f:
     data = json.load(f)
 name_of_agent=[]
